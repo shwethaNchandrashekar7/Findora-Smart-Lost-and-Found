@@ -1,4 +1,0 @@
-LOST | bottel | Location: caffe | Contact: 6364561398
-LOST | id | Location: college | Contact: 9480377895
-LOST | notes | Location: classroom | Contact: 9480377895
-FOUND | notes | Location: catten | Contact: 6364561398
